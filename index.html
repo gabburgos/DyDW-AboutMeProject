@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Inicio | Portfolio de Gabriela A. Burgos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" role="banner">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="Inicio - Portfolio de Gabriela A. Burgos">
+        <div class="logo-circle">GB</div>
+        <div class="title">Portfolio de Gabriela A. Burgos</div>
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="curriculum.html">Currículum</a>
+        <a href="certificados.html">Certificados</a>
+        <a href="contacto.html">Contacto</a>
+        <button class="theme-toggle" aria-pressed="false" aria-label="Cambiar tema">Tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero" aria-labelledby="hero-title">
+      <div class="intro">
+        <h1 id="hero-title">Hola soy <span class="highlight">Gabriela A. Burgos</span></h1>
+        <p class="lead">Analista Programadora COBOL con más de 8 años de experiencia en desarrollo y mantenimiento de aplicaciones mainframe, trabajando en entornos bancarios y telecomunicaciones. Me especializo en análisis técnico, resolución de problemas y soporte a equipos de desarrollo.</p>
+        <p><a class="cta" href="sobre-mi.html">Ver mi experiencia</a></p>
+      </div>
+      <div class="hero-visual">
+        <div class="card" style="width:260px;height:260px;display:flex;align-items:center;justify-content:center;border-radius:16px">
+          <div style="text-align:center">
+            <strong style="font-size:1.1rem;color:var(--primary)">GB</strong>
+            <div class="muted" style="font-size:0.9rem;margin-top:8px">Portfolio</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Proyectos recientes</h2>
+      <div class="projects-grid grid" aria-live="polite">
+        <article class="card">
+          <h3>Sistema de migración COBOL</h3>
+          <p class="muted">CI/CD para mainframe, integración de escaneo y despliegue.</p>
+        </article>
+
+        <article class="card">
+          <h3>Portafolio web</h3>
+          <p class="muted">Sitio responsive y accesible para presentación profesional.</p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <small>© 2025 Portfolio de Gabriela A. Burgos — Todos los derechos reservados</small>
+      <div class="muted">burgosgaa@gmail.com • +54 9 11 6460 3222</div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
